@@ -5,7 +5,7 @@ This repository collects my lab work for the module DIS 3.3 Data Integration at 
 **By:** Chaymae Loukili ([@chaymaeloukili](https://github.com/chaymaeloukili))
 
 - Course repository: [breuert/data-integration](https://github.com/breuert/data-integration)
-- Team project: link follows
+- Team project: [data-integration-projekt](https://github.com/chaymaeloukili/data-integration-projekt)
 
 ## Labs
 
@@ -15,6 +15,7 @@ This repository collects my lab work for the module DIS 3.3 Data Integration at 
 | 02 | Command Line Interface | [labs/02/](labs/02/) |
 | 03 | Version Control Software | [labs/03/](labs/03/) |
 | 04 | Agentic Coding | [labs/04/](labs/04/) |
+| 07 | Data Cleaning | [labs/07/](labs/07/) |
 
 ## Licence
 
