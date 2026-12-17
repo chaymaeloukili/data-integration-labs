@@ -4,7 +4,7 @@ Task 8 only (team project "Cinema Visits in Germany 2001–2025").
 
 ## Pull requests
 - My pull request: [#39 UF1 cinema visits per person](https://github.com/chaymaeloukili/data-integration-projekt/pull/39) – question answered with `groupby()`, chart saved from code
-- Pull request I reviewed: will follow (review of the join pull request)
+- Pull request I reviewed: [#63 Combined dataset (join)](https://github.com/chaymaeloukili/data-integration-projekt/pull/63)
 
 ## Pitch: Integration
 We join our sources on `year`: FFA tickets, Destatis population, the FFA
