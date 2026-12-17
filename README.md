@@ -16,6 +16,7 @@ This repository collects my lab work for the module DIS 3.3 Data Integration at 
 | 03 | Version Control Software | [labs/03/](labs/03/) |
 | 04 | Agentic Coding | [labs/04/](labs/04/) |
 | 07 | Data Cleaning | [labs/07/](labs/07/) |
+| 08 | Data Science Packages | [labs/08/](labs/08/) |
 
 ## Licence
 
